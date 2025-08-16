@@ -1,0 +1,139 @@
+.session-form {
+  background: #23272b;
+  color: #e0e0e0;
+  border-radius: 12px;
+  padding: 16px;
+  margin: 24px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+}
+
+.session-form-title {
+  margin-top: 0;
+  color: #90caf9;
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: normal;
+}
+
+.session-tab-bar {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.session-tab {
+  background: #23272b;
+  color: #90caf9;
+  border: none;
+  border-radius: 10px 10px 0 0;
+  padding: 12px 32px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(33,150,243,0.10);
+  transition: background 0.2s, color 0.2s;
+}
+.session-tab.selected {
+  background: #1976d2;
+  color: #fff;
+}
+
+.session-card-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+  justify-items: center;
+  margin: 0;
+  padding: 0;
+}
+@media (min-width: 600px) {
+  .session-card-list { grid-template-columns: 1fr 1fr; }
+}
+@media (min-width: 900px) {
+  .session-card-list { grid-template-columns: 1fr 1fr 1fr; }
+}
+
+.session-card {
+  background: #181c20;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+  padding: 16px;
+  margin: 24px 0 0 0;
+  width: 32%;
+  min-width: 240px;
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  box-sizing: border-box;
+}
+
+.session-card-header {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 10px;
+  letter-spacing: normal;
+}
+
+.session-card-max {
+  color: #ffd700;
+  font-size: 2.1rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+  line-height: 1.1;
+  letter-spacing: normal;
+}
+
+.session-card-latest {
+  color: #42a5f5;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+  line-height: 1.1;
+  letter-spacing: normal;
+}
+
+.session-card-label {
+  color: #b0b0b0;
+  font-size: 0.95rem;
+  font-weight: 400;
+  margin-bottom: 2px;
+  letter-spacing: normal;
+}
+
+.session-badge {
+  display: inline-flex;
+  align-items: center;
+  background: #444;
+  color: #bbb;
+  border-radius: 12px;
+  padding: 4px 14px;
+  font-size: 1rem;
+  font-weight: bold;
+  margin: 12px 0;
+  gap: 6px;
+}
+
+.session-filter-bar {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 18px;
+  align-items: center;
+}
+
+.session-filter-select, .session-sort-select {
+  border-radius: 10px;
+  border: 1.5px solid #3B82F6;
+  padding: 10px 16px;
+  background: #181c20;
+  color: rgba(255,255,255,0.85);
+  font-size: 1rem;
+  box-shadow: 0 2px 8px rgba(59,130,246,0.08);
+  transition: border 0.2s, box-shadow 0.2s;
+}
+.session-filter-select:focus, .session-sort-select:focus {
+  outline: none;
+  border: 1.5px solid #2563eb;
+  box-shadow: 0 0 0 2px #3B82F633;
+}
